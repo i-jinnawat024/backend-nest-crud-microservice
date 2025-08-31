@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/backend-nest-crud-microservice/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/backend-nest-crud-microservice/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/backend-nest-crud-microservice",
+  "projects": {
+    "backend-nest-crud-microservice": {
+      "type": "application",
+      "root": "apps/backend-nest-crud-microservice",
+      "entryFile": "main",
+      "sourceRoot": "apps/backend-nest-crud-microservice/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/backend-nest-crud-microservice/tsconfig.app.json"
+      }
+    },
+    "gateway": {
+      "type": "application",
+      "root": "apps/gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/gateway/tsconfig.app.json"
+      }
+    }
+  }
+}

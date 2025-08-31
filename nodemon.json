@@ -1,0 +1,13 @@
+{
+  "watch": [
+    "apps/gateway/src",
+    ".env.development.local",
+    ".env"
+  ],
+  "ext": "ts,js,json,env,local",
+  "ignore": [
+    "node_modules",
+    "dist"
+  ],
+  "exec": "nest start gateway"
+}
