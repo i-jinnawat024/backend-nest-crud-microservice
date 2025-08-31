@@ -31,7 +31,7 @@ export class GatewayController implements OnModuleInit {
 
   @Post('users')
   createUser(@Body() userData: any) {
-    this.logger.log('Creating user:', userData);
+    this.logger.log(`Sending user creation request: ${JSON.stringify(userData)}`);
     return this.userService.send('user.create', userData);
   }
 }

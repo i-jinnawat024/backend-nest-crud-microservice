@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start:dev": "nest start --watch"
+    "start:dev": "nest start --watch",
+    "build": "nest build"
   },
   "keywords": [],
   "author": "",
@@ -13,6 +14,8 @@
   "packageManager": "pnpm@10.13.1",
   "dependencies": {
     "@nestjs/microservices": "^11.1.6",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
     "kafkajs": "^2.2.4"
   }
 }
